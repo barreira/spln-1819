@@ -20,5 +20,5 @@ setuptools.setup(
         "Operating System :: OS Independent",
         "Topic :: Natural Language Processing"
     ],
-    install_requires=['spacys_pos_tagging','Flask', 'spacy', 'msgpack==0.5.6', 'matplotlib', 'prettytable']
+    install_requires=['spacys_pos_tagging','Flask', 'spacy', 'msgpack==1.2.1', 'matplotlib', 'prettytable']
 )
